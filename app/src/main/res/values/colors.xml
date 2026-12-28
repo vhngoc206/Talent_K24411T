@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Brand & Surface Colors -->
+    <color name="bmi_primary">#0F766E</color>
+    <color name="bmi_primary_dark">#115E59</color>
+    <color name="bmi_primary_container">#CCFBF1</color>
+    <color name="bmi_background">#F4F7F9</color>
+    <color name="bmi_surface">#FFFFFF</color>
+    <color name="bmi_text_primary">#0F172A</color>
+    <color name="bmi_text_secondary">#475569</color>
+    <color name="bmi_outline">#CBD5E1</color>
+
+    <!-- BMI Category Colors -->
+    <color name="bmi_underweight">#0284C7</color>
+    <color name="bmi_underweight_bg">#E0F2FE</color>
+
+    <color name="bmi_normal">#16A34A</color>
+    <color name="bmi_normal_bg">#DCFCE7</color>
+
+    <color name="bmi_overweight">#EA580C</color>
+    <color name="bmi_overweight_bg">#FFEDD5</color>
+
+    <color name="bmi_obese">#DC2626</color>
+    <color name="bmi_obese_bg">#FEE2E2</color>
+    <color name="my_yellow">#FFEB3B</color>
+    <color name="my_pink">#94136E</color>
+    <color name="my_white">#FDFDFD</color>
+</resources>

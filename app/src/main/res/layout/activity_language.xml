@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bmi_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    tools:context=".LanguageActivity">
+
+    <TextView
+        android:id="@+id/tvLanguageTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/language_title"
+        android:textColor="@color/bmi_text_primary"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvLanguageSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/language_subtitle"
+        android:textColor="@color/bmi_text_secondary"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/tvLanguageMulti"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="@string/language_multi"
+        android:textColor="@color/bmi_primary"
+        android:textSize="13sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEnglish"
+        style="@style/LoginPrimaryButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="32dp"
+        android:text="@string/lang_english" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVietnamese"
+        style="@style/LoginPrimaryButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/lang_vietnamese" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFrench"
+        style="@style/LoginPrimaryButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/lang_french" />
+
+</LinearLayout>

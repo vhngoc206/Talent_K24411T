@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="header_title">BMI Calculator</string>
+    <string name="header_subtitle">Check your Body Mass Index and healthy weight range</string>
+
+    <string name="unit_metric">Metric (kg / cm)</string>
+    <string name="unit_imperial">Imperial (lb / in)</string>
+
+    <string name="label_weight">Weight</string>
+    <string name="label_height">Height</string>
+    <string name="suffix_kg">kg</string>
+    <string name="suffix_lb">lb</string>
+    <string name="suffix_cm">cm</string>
+    <string name="suffix_in">in</string>
+
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="result_title">Your BMI Result</string>
+    <string name="result_healthy_range_format">Healthy weight for your height: %1$s – %2$s %3$s</string>
+
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal Weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obesity</string>
+
+    <string name="advice_underweight">Your BMI is below the standard range. Consider nutrient-dense meals and consult a healthcare provider if needed.</string>
+    <string name="advice_normal">Great job! Your BMI is within the healthy range. Maintain a balanced diet and regular physical activity.</string>
+    <string name="advice_overweight">Your BMI is slightly above the standard range. Regular exercise and mindful nutrition can help bring it into balance.</string>
+    <string name="advice_obese">Your BMI is in the obesity range. Speaking with a healthcare professional can help you build a safe, sustainable plan.</string>
+
+    <string name="scale_underweight">&lt;18.5</string>
+    <string name="scale_normal">18.5–24.9</string>
+    <string name="scale_overweight">25–29.9</string>
+    <string name="scale_obese">30+</string>
+
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_empty_height">Please enter your height</string>
+    <string name="error_invalid_weight">Enter a valid weight greater than 0</string>
+    <string name="error_invalid_height">Enter a valid height greater than 0</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Login System</string>
+    <string name="login_subtitle">Sign in with your account to continue</string>
+    <string name="login_icon_desc">Login icon</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_close">Close</string>
+    <string name="error_empty_username">Please enter your username</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_short_password">Password must be at least 4 characters</string>
+    <string name="login_success_message">Welcome, %1$s!</string>
+
+    <!-- About Screen -->
+    <string name="about_screen_title">About Me</string>
+    <string name="about_back_desc">Go back</string>
+    <string name="about_avatar_desc">Profile avatar</string>
+    <string name="about_full_name">Nguyễn Văn Tài</string>
+    <string name="about_role">Android Developer • Mobile UI/UX Enthusiast</string>
+    <string name="about_location">Ho Chi Minh City, Vietnam</string>
+
+    <string name="about_stat_projects_value">12+</string>
+    <string name="about_stat_projects_label">Projects</string>
+    <string name="about_stat_experience_value">2+ Yrs</string>
+    <string name="about_stat_experience_label">Experience</string>
+    <string name="about_stat_passion_value">100%</string>
+    <string name="about_stat_passion_label">Passion</string>
+
+    <string name="about_bio_title">Introduction</string>
+    <string name="about_bio_content">Hello! I am a passionate mobile developer who loves building clean, intuitive, and helpful Android applications. I enjoy turning ideas into smooth user experiences with Material Design and modern Android architecture.</string>
+
+    <string name="about_activities_title">Activities &amp; Interests</string>
+    <string name="about_activity_1_title">Mobile App Development</string>
+    <string name="about_activity_1_desc">Designing and building Android apps with Java, Kotlin, and Material 3.</string>
+    <string name="about_activity_2_title">UI/UX &amp; Health Tech</string>
+    <string name="about_activity_2_desc">Creating wellness tools like BMI Calculator to help people track daily health.</string>
+    <string name="about_activity_3_title">Learning &amp; Community</string>
+    <string name="about_activity_3_desc">Sharing knowledge, exploring new tech, and collaborating on open-source projects.</string>
+
+    <string name="about_skills_title">Skills</string>
+    <string name="skill_android">Android</string>
+    <string name="skill_java">Java</string>
+    <string name="skill_uiux">UI / UX</string>
+    <string name="skill_material3">Material 3</string>
+
+    <string name="about_contact_title">Contact</string>
+    <string name="about_email">tainguyen.dev@example.com</string>
+    <string name="about_btn_contact">Send Email</string>
+    <string name="about_btn_back">Back</string>
+    <string name="about_no_email_app">No email app found on this device</string>
+    <string name="str_calculator_application">Calculator Application</string>
+
+    <!-- Language Screen -->
+    <string name="language_title">Choose your language</string>
+    <string name="language_subtitle">Select a language to continue</string>
+    <string name="language_multi" translatable="false">Language · Ngôn ngữ · Langue</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="lang_vietnamese" translatable="false">Tiếng Việt</string>
+    <string name="lang_french" translatable="false">Français</string>
+    <string name="str_amount_tax_app">Amount Tax Application</string>
+    <string name="str_salary">SALARY:</string>
+    <string name="str_salary_net">NET SALARY:</string>
+    <string name="str_tax_simple">Tax Simple</string>
+    <string name="str_tax_full_topping">Tax Full</string>
+    <string name="str_tax_amount">Tax Amount:</string>
+    <string name="str_tax_subtitle">Personal income tax 2026 · unit: million VND/month</string>
+    <string name="str_unit_million">million</string>
+    <string name="str_full_options">Tax Full options</string>
+    <string name="str_full_options_hint">Only used when you tap Tax Full</string>
+    <string name="str_dependents">Dependents</string>
+    <string name="str_dependents_hint">6.2 million deducted per person</string>
+    <string name="str_decrease">Remove one dependent</string>
+    <string name="str_increase">Add one dependent</string>
+    <string name="str_insurance">Compulsory insurance (10.5%)</string>
+    <string name="str_insurance_salary">Insurance salary (blank = salary)</string>
+    <string name="str_region">Minimum wage region</string>
+    <string name="str_other_deduction">Other deductions (charity, pension…)</string>
+    <string name="str_not_calculated">NOT CALCULATED</string>
+    <string name="str_detail">Calculation details</string>
+    <string name="str_row_social">Social insurance (8%)</string>
+    <string name="str_row_health">Health insurance (1.5%)</string>
+    <string name="str_row_unemployment">Unemployment insurance (1%)</string>
+    <string name="str_row_personal">Personal deduction</string>
+    <string name="str_row_dependents">Dependents (%1$d)</string>
+    <string name="str_row_other">Other deductions</string>
+    <string name="str_row_taxable">Taxable income</string>
+    <string name="str_row_bracket">Bracket %1$d (%2$d%%)</string>
+    <string name="str_row_total_tax">Total tax</string>
+    <string name="str_error_number">Please enter a valid number</string>
+    <string name="str_error_unit">Enter in millions, e.g. 80</string>
+    <string name="str_close">Close</string>
+    <string name="str_ask_for_close">Are you sure you want to exit?</string>
+    <string name="str_say_yes">Yes</string>
+    <string name="str_say_no">No</string>
+</resources>
