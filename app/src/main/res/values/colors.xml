@@ -28,4 +28,8 @@
     <color name="my_yellow">#FFEB3B</color>
     <color name="my_pink">#94136E</color>
     <color name="my_white">#FDFDFD</color>
+
+    <!-- Calculator Colors -->
+    <color name="calc_function">#E2E8F0</color>
+    <color name="calc_operator">#F6E1EF</color>
 </resources>

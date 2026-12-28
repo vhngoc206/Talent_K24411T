@@ -111,4 +111,9 @@
     <string name="str_ask_for_close">Voulez-vous vraiment quitter ?</string>
     <string name="str_say_yes">Oui</string>
     <string name="str_say_no">Non</string>
+    <string name="str_calc_comma">,</string>
+    <string name="str_calc_error_divide">Division par zéro impossible</string>
+    <string name="str_calc_error_sqrt">Racine carrée d\'un nombre négatif impossible</string>
+    <string name="str_calc_error_big">Le nombre est trop grand</string>
+    <string name="str_calc_memory">Mémoire : %1$s</string>
 </resources>

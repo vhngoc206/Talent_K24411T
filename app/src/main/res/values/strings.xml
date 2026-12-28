@@ -133,4 +133,41 @@
     <string name="str_ask_for_close">Are you sure you want to exit?</string>
     <string name="str_say_yes">Yes</string>
     <string name="str_say_no">No</string>
+
+    <!-- Calculator Screen -->
+    <string name="str_calc_percent" translatable="false" formatted="false">%</string>
+    <string name="str_calc_ce" translatable="false">CE</string>
+    <string name="str_calc_c" translatable="false">C</string>
+    <string name="str_calc_del" translatable="false">Del</string>
+    <string name="str_calc_inverse" translatable="false">1/x</string>
+    <string name="str_calc_square" translatable="false">x²</string>
+    <string name="str_calc_sqrt" translatable="false">√x</string>
+    <string name="str_calc_divide" translatable="false">÷</string>
+    <string name="str_calc_multiply" translatable="false">×</string>
+    <string name="str_calc_minus" translatable="false">−</string>
+    <string name="str_calc_plus" translatable="false">+</string>
+    <string name="str_calc_plus_minus" translatable="false">+/−</string>
+    <string name="str_calc_equals" translatable="false">=</string>
+    <string name="str_calc_0" translatable="false">0</string>
+    <string name="str_calc_1" translatable="false">1</string>
+    <string name="str_calc_2" translatable="false">2</string>
+    <string name="str_calc_3" translatable="false">3</string>
+    <string name="str_calc_4" translatable="false">4</string>
+    <string name="str_calc_5" translatable="false">5</string>
+    <string name="str_calc_6" translatable="false">6</string>
+    <string name="str_calc_7" translatable="false">7</string>
+    <string name="str_calc_8" translatable="false">8</string>
+    <string name="str_calc_9" translatable="false">9</string>
+    <string name="str_calc_mc" translatable="false">MC</string>
+    <string name="str_calc_mr" translatable="false">MR</string>
+    <string name="str_calc_m_plus" translatable="false">M+</string>
+    <string name="str_calc_m_minus" translatable="false">M−</string>
+    <string name="str_calc_ms" translatable="false">MS</string>
+    <string name="str_calc_m" translatable="false">M</string>
+    <string name="str_calc_history" translatable="false">%1$s =</string>
+    <string name="str_calc_comma">.</string>
+    <string name="str_calc_error_divide">Cannot divide by zero</string>
+    <string name="str_calc_error_sqrt">Cannot take the square root of a negative number</string>
+    <string name="str_calc_error_big">The number is too big</string>
+    <string name="str_calc_memory">Memory: %1$s</string>
 </resources>

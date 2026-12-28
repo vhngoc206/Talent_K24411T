@@ -111,4 +111,9 @@
     <string name="str_ask_for_close">Bạn có chắc muốn thoát không?</string>
     <string name="str_say_yes">Có</string>
     <string name="str_say_no">Không</string>
+    <string name="str_calc_comma">,</string>
+    <string name="str_calc_error_divide">Không thể chia cho 0</string>
+    <string name="str_calc_error_sqrt">Không thể lấy căn của số âm</string>
+    <string name="str_calc_error_big">Số quá lớn</string>
+    <string name="str_calc_memory">Bộ nhớ: %1$s</string>
 </resources>

@@ -5,267 +5,285 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/bmi_background"
     android:orientation="vertical"
     tools:context=".CalculatorActivity">
 
-    <TextView
-        android:id="@+id/txtFormula"
+    <!-- Screen -->
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:background="#B8B69E"
-        android:text=""
-        android:textSize="24sp" />
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp">
 
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/str_calculator_application"
+            android:textColor="@color/bmi_text_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:ellipsize="start"
+            android:gravity="end"
+            android:singleLine="true"
+            android:textColor="@color/bmi_text_secondary"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/txtFormula"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:autoSizeMaxTextSize="48sp"
+            android:autoSizeMinTextSize="16sp"
+            android:autoSizeTextType="uniform"
+            android:gravity="end|bottom"
+            android:maxLines="3"
+            android:textColor="@color/bmi_text_primary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Memory -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal">
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
 
         <TextView
             android:id="@+id/txtMC"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:background="#DFA4E9"
-            android:gravity="center"
-            android:text="MC" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="clearMemory"
+            android:text="@string/str_calc_mc" />
 
         <TextView
             android:id="@+id/txtMR"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="#75CCD9"
-            android:gravity="center"
-            android:text="MR" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="recallMemory"
+            android:text="@string/str_calc_mr" />
 
         <TextView
             android:id="@+id/txtMPlus"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="#E96C63"
-            android:gravity="center"
-            android:text="M+" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="addMemory"
+            android:text="@string/str_calc_m_plus" />
 
         <TextView
             android:id="@+id/txtMMinus"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:background="#EBAF59"
-            android:gravity="center"
-            android:text="M-" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="subtractMemory"
+            android:text="@string/str_calc_m_minus" />
 
         <TextView
             android:id="@+id/txtMS"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:background="#E75B8B"
-            android:gravity="center"
-            android:text="MS" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="storeMemory"
+            android:text="@string/str_calc_ms" />
 
         <TextView
             android:id="@+id/txtM"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:background="#FFEB3B"
-            android:gravity="center"
-            android:text="M" />
+            style="@style/CalcMemoryStyle"
+            android:onClick="showMemory"
+            android:text="@string/str_calc_m" />
     </LinearLayout>
 
     <TableLayout
-        android:stretchColumns="*"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="0dp"
+        android:layout_weight="5"
+        android:paddingHorizontal="12dp"
+        android:paddingBottom="12dp"
+        android:stretchColumns="*">
 
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
                 android:id="@+id/btnPercent"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="%" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="doPercent"
+                android:text="@string/str_calc_percent" />
 
             <Button
                 android:id="@+id/btnCE"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="CE" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="clearEntry"
+                android:text="@string/str_calc_ce" />
 
             <Button
-                android:onClick="clearData"
                 android:id="@+id/btnC"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="C" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="clearData"
+                android:text="@string/str_calc_c" />
 
             <Button
-                android:onClick="deleteLast"
                 android:id="@+id/btnDel"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Del" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="deleteLast"
+                android:text="@string/str_calc_del" />
         </TableRow>
+
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
                 android:id="@+id/btnInverse"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="1/x" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="doInverse"
+                android:text="@string/str_calc_inverse" />
 
             <Button
                 android:id="@+id/btnSquare"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="x^2" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="doSquare"
+                android:text="@string/str_calc_square" />
 
             <Button
                 android:id="@+id/btnsqrt"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="sqrt" />
+                style="@style/CalcFunctionStyle"
+                android:onClick="doSquareRoot"
+                android:text="@string/str_calc_sqrt" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btnDivide"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text=":" />
+                style="@style/CalcOperatorStyle"
+                android:onClick="inputOperator"
+                android:text="@string/str_calc_divide" />
         </TableRow>
+
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn7"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="7" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_7" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn8"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="8" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_8" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn9"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="9" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_9" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btnx"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="x" />
+                style="@style/CalcOperatorStyle"
+                android:onClick="inputOperator"
+                android:text="@string/str_calc_multiply" />
         </TableRow>
+
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn4"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="4" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_4" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn5"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="5" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_5" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn6"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="6" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_6" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btnMinus"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="-" />
+                style="@style/CalcOperatorStyle"
+                android:onClick="inputOperator"
+                android:text="@string/str_calc_minus" />
         </TableRow>
+
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="1" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_1" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn2"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="2" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_2" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn3"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="3" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_3" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btnPlus"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="+" />
+                style="@style/CalcOperatorStyle"
+                android:onClick="inputOperator"
+                android:text="@string/str_calc_plus" />
         </TableRow>
+
         <TableRow
             android:layout_width="match_parent"
-            android:layout_height="match_parent" >
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <Button
                 android:id="@+id/btnPlusMinus"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="+/-" />
+                style="@style/CalcNumberStyle"
+                android:onClick="changeSign"
+                android:text="@string/str_calc_plus_minus" />
 
             <Button
-                android:onClick="inputData"
                 android:id="@+id/btn0"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0" />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputData"
+                android:text="@string/str_calc_0" />
 
             <Button
                 android:id="@+id/btnComma"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="," />
+                style="@style/CalcNumberStyle"
+                android:onClick="inputComma"
+                android:text="@string/str_calc_comma" />
 
             <Button
                 android:id="@+id/btnEquals"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="=" />
+                style="@style/CalcEqualsStyle"
+                android:onClick="doEquals"
+                android:text="@string/str_calc_equals" />
         </TableRow>
-
     </TableLayout>
 
 </LinearLayout>

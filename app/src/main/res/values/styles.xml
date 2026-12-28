@@ -29,4 +29,47 @@
         <item name="strokeColor">@color/bmi_outline</item>
     </style>
 
+    <style name="CalcNumberStyle" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/bmi_text_primary</item>
+        <item name="backgroundTint">@color/bmi_surface</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="CalcFunctionStyle" parent="CalcNumberStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="backgroundTint">@color/calc_function</item>
+    </style>
+
+    <style name="CalcOperatorStyle" parent="CalcNumberStyle">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/my_pink</item>
+        <item name="backgroundTint">@color/calc_operator</item>
+    </style>
+
+    <style name="CalcEqualsStyle" parent="CalcOperatorStyle">
+        <item name="android:textColor">@color/my_white</item>
+        <item name="backgroundTint">@color/my_pink</item>
+    </style>
+
+    <style name="CalcMemoryStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/my_pink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
 </resources>
