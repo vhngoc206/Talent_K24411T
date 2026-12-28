@@ -111,4 +111,6 @@
     <string name="str_ask_for_close">Voulez-vous vraiment quitter ?</string>
     <string name="str_say_yes">Oui</string>
     <string name="str_say_no">Non</string>
+    <string name="str_reset">Réinitialiser</string>
+    <string name="str_amount_million">%1$s millions</string>
 </resources>

@@ -111,4 +111,6 @@
     <string name="str_ask_for_close">Bạn có chắc muốn thoát không?</string>
     <string name="str_say_yes">Có</string>
     <string name="str_say_no">Không</string>
+    <string name="str_reset">Đặt lại</string>
+    <string name="str_amount_million">%1$s triệu</string>
 </resources>

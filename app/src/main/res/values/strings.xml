@@ -133,4 +133,15 @@
     <string name="str_ask_for_close">Are you sure you want to exit?</string>
     <string name="str_say_yes">Yes</string>
     <string name="str_say_no">No</string>
+    <string name="str_reset">Reset</string>
+    <string name="str_amount_million">%1$s million</string>
+    <string name="str_amount_minus" translatable="false">− %1$s</string>
+    <string name="str_salary_default" translatable="false">80</string>
+    <string name="str_dependent_minus" translatable="false">−</string>
+    <string name="str_dependent_plus" translatable="false">+</string>
+    <string name="str_dependent_zero" translatable="false">0</string>
+    <string name="str_region_1" translatable="false">I</string>
+    <string name="str_region_2" translatable="false">II</string>
+    <string name="str_region_3" translatable="false">III</string>
+    <string name="str_region_4" translatable="false">IV</string>
 </resources>
