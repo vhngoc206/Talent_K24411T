@@ -17,6 +17,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 
 import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.google.android.material.materialswitch.MaterialSwitch;
@@ -61,15 +62,23 @@ public class AmountTaxActivity extends AppCompatActivity {
     View cardResult;
     View cardDetail;
     LinearLayout layoutDetail;
+    Button btnReset;
     Button btnClose;
 
     int dependents = 0;
+    // Cách tính gần nhất: 0 chưa tính, 1 Tax Simple, 2 Tax Full
+    int lastTax = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_amount_tax);
+        // Nền sáng nên icon hệ thống phải màu tối
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), findViewById(R.id.main));
+        controller.setAppearanceLightStatusBars(true);
+        controller.setAppearanceLightNavigationBars(true);
         addViews();
         addEvents();
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -80,7 +89,35 @@ public class AmountTaxActivity extends AppCompatActivity {
         });
     }
 
+    // Giữ dữ liệu khi xoay màn hình
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putInt("dependents", dependents);
+        outState.putInt("lastTax", lastTax);
+    }
+
+    @Override
+    protected void onRestoreInstanceState(Bundle savedInstanceState) {
+        super.onRestoreInstanceState(savedInstanceState);
+        dependents = savedInstanceState.getInt("dependents");
+        txtDependents.setText(String.valueOf(dependents));
+        int tax = savedInstanceState.getInt("lastTax");
+        if (tax == 1) {
+            doTaxSimple(null);
+        } else if (tax == 2) {
+            doTaxFull(null);
+        }
+    }
+
     private void addEvents() {
+        btnReset.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                processReset();
+            }
+        });
+
         btnClose.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -92,6 +129,25 @@ public class AmountTaxActivity extends AppCompatActivity {
         View layoutInsurance = findViewById(R.id.layoutInsurance);
         swInsurance.setOnCheckedChangeListener((button, isChecked) ->
                 layoutInsurance.setVisibility(isChecked ? View.VISIBLE : View.GONE));
+    }
+
+    /** Đưa màn hình về như lúc mới mở. */
+    private void processReset() {
+        for (EditText editText : new EditText[]{edtSalary, edtInsuranceSalary, edtOther}) {
+            editText.setText("");
+            editText.setError(null);
+        }
+        dependents = 0;
+        txtDependents.setText(String.valueOf(dependents));
+        swInsurance.setChecked(true);
+        toggleRegion.check(R.id.btnRegion1);
+
+        lastTax = 0;
+        txtNetSalary.setText(R.string.str_not_calculated);
+        txtAmountTax.setText(R.string.str_not_calculated);
+        layoutDetail.removeAllViews();
+        cardDetail.setVisibility(View.GONE);
+        edtSalary.requestFocus();
     }
 
     private void processCloseActivity() {
@@ -129,6 +185,7 @@ public class AmountTaxActivity extends AppCompatActivity {
         cardResult = findViewById(R.id.cardResult);
         cardDetail = findViewById(R.id.cardDetail);
         layoutDetail = findViewById(R.id.layoutDetail);
+        btnReset = findViewById(R.id.btnReset);
         btnClose = findViewById(R.id.btnClose);
     }
 
@@ -153,6 +210,7 @@ public class AmountTaxActivity extends AppCompatActivity {
             return;
         }
         double tax = getAmountTax(salary);
+        lastTax = 1;
 
         layoutDetail.removeAllViews();
         showBrackets(salary, tax);
@@ -186,6 +244,7 @@ public class AmountTaxActivity extends AppCompatActivity {
         double dependentDeduction = dependents * DEPENDENT_DEDUCTION;
         double taxable = getTaxableIncome(salary, insurance, dependents, other);
         double tax = getAmountTax(taxable);
+        lastTax = 2;
 
         layoutDetail.removeAllViews();
         if (swInsurance.isChecked()) {
@@ -289,9 +348,8 @@ public class AmountTaxActivity extends AppCompatActivity {
     }
 
     private void showResult(double netSalary, double tax) {
-        String unit = " " + getString(R.string.str_unit_million);
-        txtNetSalary.setText(format(netSalary) + unit);
-        txtAmountTax.setText(format(tax) + unit);
+        txtNetSalary.setText(getString(R.string.str_amount_million, format(netSalary)));
+        txtAmountTax.setText(getString(R.string.str_amount_million, format(tax)));
         cardDetail.setVisibility(View.VISIBLE);
 
         // Ẩn bàn phím rồi cuộn tới kết quả
@@ -325,7 +383,7 @@ public class AmountTaxActivity extends AppCompatActivity {
     }
 
     private String minus(double value) {
-        return "− " + format(value);
+        return getString(R.string.str_amount_minus, format(value));
     }
 
     /** Lấy tối đa 3 số lẻ, tức chính xác đến nghìn đồng. */

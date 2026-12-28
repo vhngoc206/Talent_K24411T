@@ -111,6 +111,8 @@
     <string name="str_ask_for_close">Bạn có chắc muốn thoát không?</string>
     <string name="str_say_yes">Có</string>
     <string name="str_say_no">Không</string>
+    <string name="str_reset">Đặt lại</string>
+    <string name="str_amount_million">%1$s triệu</string>
     <string name="str_calc_comma">,</string>
     <string name="str_calc_error_divide">Không thể chia cho 0</string>
     <string name="str_calc_error_sqrt">Không thể lấy căn của số âm</string>
